@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portofolio Atika Zalfa Maulidia</title>
+<meta name="description" content="Portofolio Data Analyst &amp; Business Intelligence Atika Zalfa Maulidia, mahasiswa S1 Bisnis Digital Telkom University Surabaya.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Rubik:wght@500;600;700&display=swap" rel="stylesheet">
+<script>try{var s=localStorage.getItem('theme');document.documentElement.dataset.theme=s||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+<style>
+:root{
+  color-scheme:light;
+  --bg:#fff; --fg:#14233a; --muted:#55607a; --line:#e4ded8;
+  --blue:#1A2868; --blue-soft:#e6e8f3; --yellow:#F0C030; --yellow-soft:#fdf2cc; --yellow-ink:#6b4f00; --red:#C41230;
+  --head:#1A2868; --accent:#C41230; --frame:#fff;
+  --glass:rgba(255,255,255,.62); --glass-line:rgba(255,255,255,.95);
+  --t-blue:linear-gradient(140deg,rgba(255,255,255,.82),rgba(214,218,242,.62));
+  --t-yel:linear-gradient(140deg,rgba(255,250,228,.9),rgba(253,236,178,.55));
+  --t-lav:linear-gradient(115deg,rgba(255,255,255,.85) 40%,rgba(196,200,236,.7));
+  --shadow:0 18px 40px -24px rgba(26,40,104,.42),0 2px 6px rgba(26,40,104,.05);
+  --display:"Rubik","Bahnschrift","Trebuchet MS",system-ui,sans-serif;
+  --body:"Poppins","Segoe UI",system-ui,sans-serif;
+}
+@media screen{
+  :root[data-theme=dark]{
+    color-scheme:dark;
+    --bg:#0b1130; --fg:#e8ebf7; --muted:#a7afcc; --line:rgba(255,255,255,.12);
+    --blue-soft:rgba(140,155,255,.14); --yellow-soft:rgba(240,192,48,.15); --yellow-ink:#f6d77a;
+    --head:#cdd4ff; --accent:#ff6d84; --frame:#151c45;
+    --glass:rgba(255,255,255,.05); --glass-line:rgba(255,255,255,.1);
+    --t-blue:linear-gradient(140deg,rgba(255,255,255,.06),rgba(110,125,230,.14));
+    --t-yel:linear-gradient(140deg,rgba(255,255,255,.05),rgba(240,192,48,.13));
+    --t-lav:linear-gradient(115deg,rgba(255,255,255,.05) 40%,rgba(150,160,235,.16));
+    --shadow:0 18px 40px -22px rgba(0,0,0,.7);
+  }
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1rem/1.62 var(--body);overflow-x:clip;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+  radial-gradient(42vw 32vw at 6% 10%,rgba(240,192,48,.17),transparent 70%),
+  radial-gradient(40vw 36vw at 98% 32%,rgba(110,122,226,.16),transparent 70%),
+  radial-gradient(44vw 30vw at 16% 98%,rgba(196,18,48,.07),transparent 70%),
+  radial-gradient(34vw 30vw at 88% 100%,rgba(240,192,48,.13),transparent 70%)}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--display);margin:0;line-height:1.08;text-wrap:balance}
+p{margin:0}
+b{font-weight:600}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:max(20px,4vw)}
+.g{background:var(--glass);border:1px solid var(--glass-line);border-radius:22px;box-shadow:var(--shadow);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.g-blue{background:var(--t-blue)} .g-yel{background:var(--t-yel)} .g-lav{background:var(--t-lav)}
+.eyebrow{display:flex;align-items:center;gap:.55rem;font:700 .8rem var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.7rem}
+.eyebrow::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--yellow);flex:none}
+.lbl{font:600 .7rem var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ponly{display:none}
+
+/* header */
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 82%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.7rem}
+.brand{display:flex;align-items:center;gap:.65rem;text-decoration:none;font:700 1.02rem var(--display);color:var(--accent);white-space:nowrap}
+.brand i{font-style:normal;display:grid;place-items:center;width:2.3rem;height:2.3rem;border-radius:50%;background:var(--blue);color:#fff;font-size:.82rem;letter-spacing:.03em;box-shadow:inset 0 0 0 2px rgba(255,255,255,.15)}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{text-decoration:none;font-size:.9rem;color:var(--muted);padding:.55rem .85rem;border-radius:999px}
+.nav a:hover{color:var(--head);background:var(--blue-soft)}
+.tog{flex:none;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--glass);color:var(--head);display:grid;place-items:center;cursor:pointer;margin-left:.4rem}
+.tog svg{width:1.15rem;height:1.15rem}
+:root[data-theme=dark] .tog .moon,:root:not([data-theme=dark]) .tog .sun{display:none}
+.right{display:flex;align-items:center}
+
+/* hero */
+.hero{padding-top:clamp(2.2rem,5vw,4rem);text-align:center}
+.ttl{position:relative;font-size:min(14.6vw,10rem);padding-block:.46em .4em}
+.ttl h1{font-size:1em;font-weight:700;color:var(--head);letter-spacing:-.012em;line-height:.9;position:relative;z-index:1}
+.cap{position:absolute;z-index:2;height:.3em;border-radius:999px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.9);box-shadow:0 .12em .22em -.08em rgba(26,40,104,.3);-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px)}
+:root[data-theme=dark] .cap{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.22)}
+.c1{right:-1.5%;top:.5em;width:33%}
+.c2{left:-2%;top:.9em;width:35%}
+.tag,.who{position:absolute;z-index:3;display:flex;align-items:center;gap:.5rem;font-size:1rem}
+.tag{left:3%;top:0}
+.tag i{width:1.4rem;height:1.4rem;border-radius:50%;border:1.5px solid var(--accent)}
+.tag b{border:1.5px solid var(--accent);color:var(--accent);border-radius:999px;padding:.12rem 1rem;font-weight:500}
+.who{right:3%;bottom:0}
+.who i{width:1.15rem;height:1.15rem;border-radius:50%;background:var(--yellow)}
+.who b{background:var(--yellow-soft);color:var(--accent);border-radius:999px;padding:.18rem 1rem;font-weight:500}
+.role{font:600 clamp(1.15rem,2.3vw,1.65rem) var(--body);color:var(--accent);margin-top:1.4rem}
+.org{color:var(--muted);font-size:.95rem;margin-top:.2rem}
+.rule{height:1px;background:var(--line);margin-top:2.2rem}
+
+/* profile */
+.profile{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem,5vw,4.5rem);align-items:center;padding-block:clamp(2.6rem,5vw,4.2rem)}
+.ph{position:relative;width:min(100%,22rem);margin-inline:auto;aspect-ratio:1}
+.ph .ring{width:100%;height:100%;border-radius:50%;border:3px solid var(--blue);overflow:hidden;background:#ececee;box-shadow:var(--shadow)}
+.ph .ring{position:relative}
+.ph .ring img{position:absolute;width:102%;height:auto;max-width:none;left:-1%;top:-15%}
+.sp{position:absolute;pointer-events:none;filter:drop-shadow(0 8px 12px rgba(26,40,104,.22));animation:fl 6s ease-in-out infinite}
+.sp1{width:36%;right:-14%;top:-6%;animation-delay:-1s}
+.sp2{width:20%;left:-2%;top:2%;animation-duration:5s;animation-delay:-2.4s}
+.sp3{width:19%;left:-9%;bottom:4%;animation-duration:6.5s}
+.sp4{width:19%;right:-3%;bottom:-4%;animation-duration:5.5s;animation-delay:-3s;--r0:-6deg;--r1:5deg}
+.sp *{transform-box:fill-box}
+.sp1 .b{transform-origin:50% 100%;animation:grow 2.6s ease-in-out infinite alternate}
+.sp1 .b2{animation-delay:-.9s}.sp1 .b3{animation-delay:-1.7s}
+.sp1 .ar{animation:fl 3.2s ease-in-out infinite}
+.sp2 .pop{animation:pop 2.4s ease-in-out infinite alternate}
+.sp3 .d3{animation:lift 2.8s ease-in-out infinite alternate}
+.sp3 .d2{animation:lift2 2.8s ease-in-out infinite alternate}
+@keyframes fl{0%,100%{transform:translateY(0) rotate(var(--r0,0deg))}50%{transform:translateY(-7%) rotate(var(--r1,2deg))}}
+@keyframes grow{from{transform:scaleY(.78)}to{transform:scaleY(1)}}
+@keyframes pop{from{transform:translate(0,0)}to{transform:translate(4px,3px)}}
+@keyframes lift{from{transform:translateY(0)}to{transform:translateY(-5px)}}
+@keyframes lift2{from{transform:translateY(0)}to{transform:translateY(-2.5px)}}
+.bio h2{font-size:clamp(2.1rem,4.4vw,3.4rem);color:var(--head);font-weight:700}
+.bio .lead{margin-top:1rem;color:var(--muted)}
+.bio .lead b{color:var(--accent)}
+.edu{margin-top:1.3rem;display:flex;flex-wrap:wrap;gap:.2rem 1rem;align-items:center;padding:.7rem 1.2rem;border-radius:18px;font-size:.86rem;color:var(--muted)}
+.edu b{color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin-top:1rem}
+.stat{padding:.95rem 1.1rem;border-radius:18px}
+.stat b{display:block;font:700 2.1rem/1 var(--display);color:var(--head)}
+.stat span{display:block;font-size:.8rem;color:var(--muted);line-height:1.38;margin-top:.4rem}
+
+/* trio + skills */
+.sect{padding-block:clamp(1.8rem,4vw,3rem)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.card{padding:1.3rem 1.4rem 1.1rem}
+.card h3,.panel h3{display:flex;align-items:center;gap:.55rem;font-size:1.55rem;color:var(--accent);font-weight:700;margin-bottom:.7rem}
+.card h3::before,.panel h3::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--blue);flex:none}
+.g-yel h3::before{background:var(--yellow)}
+:root[data-theme=dark] .card h3::before,:root[data-theme=dark] .panel h3::before{background:var(--head)}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.48rem 0;border-bottom:1px solid var(--line);font-size:.86rem;line-height:1.4}
+.rows li:last-child{border:0}
+.rows li small{display:block;color:var(--muted);font-size:.76rem}
+.rows a{text-decoration:none}.rows a:hover{color:var(--accent)}
+.rows em{font-style:normal;color:var(--muted);font-size:.76rem;white-space:nowrap}
+.panel{padding:1.3rem 1.4rem;margin-top:1rem}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(6.6rem,1fr));gap:1.1rem .6rem;margin-top:.8rem}
+.app{display:flex;flex-direction:column;align-items:center;gap:.5rem;font-size:.78rem;text-align:center;line-height:1.3}
+.app i{font-style:normal;width:4.3rem;height:4.3rem;flex:none;box-sizing:border-box;border-radius:1.15rem;display:block;padding:.62rem;background:#fff;border:1px solid rgba(20,35,58,.08);box-shadow:0 12px 20px -12px rgba(20,35,58,.45);overflow:hidden}
+.app i img{width:100%;height:100%;object-fit:contain;display:block}
+.app i.wide{padding:.38rem}
+.app i.xs{padding:.2rem}
+.app i.full{padding:0}
+.app i.full img{object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{padding:.45rem 1rem;border-radius:999px;font:600 .82rem var(--body);background:var(--blue);color:#fff}
+.chip:nth-child(even){background:var(--yellow);color:#1d1a10}
+:root[data-theme=dark] .chip:nth-child(odd){background:#3446b0}
+
+/* karya */
+.sec{font-size:clamp(1.9rem,3.6vw,2.7rem);color:var(--head);font-weight:700;margin-bottom:1.5rem;max-width:24ch}
+.works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+.work{position:relative;display:block;height:22rem;border-radius:26px;overflow:hidden;text-decoration:none;isolation:isolate;box-shadow:var(--shadow)}
+.w-navy{background:radial-gradient(120% 90% at 15% 0%,#4153bd,#1A2868 62%)}
+.w-yel{background:radial-gradient(120% 90% at 15% 0%,#ffe48f,#F0C030 62%)}
+.w-red{background:radial-gradient(120% 90% at 15% 0%,#ec4a67,#b30f2b 62%)}
+.w-lav{background:radial-gradient(120% 90% at 15% 0%,#d9dcfa,#8f97da 66%)}
+.fan{position:absolute;inset:0 0 30% 0}
+.fan img{position:absolute;width:62%;aspect-ratio:16/10;object-fit:cover;object-position:0 0;border-radius:10px;border:3px solid #fff;background:#fff;box-shadow:0 14px 26px -12px rgba(0,0,0,.5);transition:transform .35s ease}
+.fan img.ct{object-fit:contain;object-position:50% 50%}
+.fan img:nth-child(1){left:2%;top:22%;transform:rotate(-9deg)}
+.fan img:nth-child(2){right:2%;top:20%;transform:rotate(8deg)}
+.fan img:nth-child(3){left:19%;top:10%;z-index:2}
+.fan.two img{width:68%}
+.fan.two img:nth-child(1){left:3%;top:12%;transform:rotate(-6deg)}
+.fan.two img:nth-child(2){left:auto;right:3%;top:30%;transform:rotate(5deg);z-index:2}
+.fan.one img{left:9%;width:82%;top:13%;transform:rotate(-3deg)}
+.work:hover .fan img:nth-child(1){transform:rotate(-12deg) translateX(-5%)}
+.work:hover .fan img:nth-child(2){transform:rotate(11deg) translateX(5%)}
+.work:hover .fan img:nth-child(3),.work:hover .fan.one img{transform:translateY(-4%) rotate(0)}
+.lab{position:absolute;left:.7rem;right:.7rem;bottom:.7rem;z-index:3;padding:.95rem 1.2rem 1rem;border-radius:20px;background:rgba(255,255,255,.17);border:1px solid rgba(255,255,255,.38);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:#fff}
+.w-yel .lab,.w-lav .lab{color:#121c55;background:rgba(255,255,255,.4)}
+.lab small{display:block;font:600 .68rem var(--display);letter-spacing:.12em;text-transform:uppercase;opacity:.9}
+.lab strong{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem;font:700 1.36rem/1.15 var(--display);margin-top:.25rem}
+.lab em{display:block;font-style:normal;font-size:.8rem;opacity:.95;margin-top:.3rem}
+
+/* mini projects */
+.mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.mc{overflow:hidden;display:flex;flex-direction:column}
+.mc .th{height:10.5rem;background:#fff;border-bottom:1px solid var(--line);overflow:hidden}
+.mc .th img{width:100%;height:100%;object-fit:contain;padding:.6rem}
+.mc .th.cv img{object-fit:cover;object-position:0 0;padding:0}
+.mc .tx{padding:1rem 1.15rem 1.2rem}
+.mc .tg{font:600 .68rem var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.mc h4{font-size:1.08rem;color:var(--head);margin:.3rem 0 .35rem;font-weight:600}
+.mc p{font-size:.83rem;color:var(--muted);line-height:1.5}
+.val{height:10.5rem;background:radial-gradient(120% 100% at 10% 0%,#3446b0,#1A2868 65%);color:#fff;padding:1.1rem 1.3rem;display:flex;flex-direction:column;justify-content:space-between}
+.val small{font:600 .68rem var(--display);letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.val .big{font:700 2.6rem/1 var(--display)}
+.val .row{display:flex;gap:1.4rem;font-size:.74rem;opacity:.9}
+.val .row b{display:block;font:700 1.1rem var(--display);opacity:1}
+
+/* awards */
+.awards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem;margin-top:1.3rem}
+.aw{padding:1rem;display:grid;grid-template-rows:auto 1fr;gap:1rem}
+.aw .fr{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff;aspect-ratio:1.414;box-shadow:var(--shadow)}
+.aw .fr img{width:100%;height:100%;object-fit:cover;object-position:top}
+.awb{padding:0 .35rem .35rem}
+.badge{display:inline-block;padding:.32rem .85rem;border-radius:999px;font:700 .7rem var(--display);letter-spacing:.08em;text-transform:uppercase;background:var(--red);color:#fff}
+.badge.y{background:var(--yellow);color:#1d1a10}
+.aw h3{font-size:1.35rem;color:var(--head);font-weight:700;line-height:1.22;margin-top:.65rem}
+.aw .by{color:var(--muted);font-size:.84rem;margin:.3rem 0 .65rem}
+.aw p{font-size:.9rem;line-height:1.55}
+.aw .kpis{margin-top:.85rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.85rem}
+.tags span{padding:.28rem .75rem;border-radius:999px;font:600 .74rem var(--body);background:var(--blue-soft);color:var(--head)}
+.aw-row{display:grid;grid-template-columns:11rem minmax(0,1fr) auto;gap:1.2rem;align-items:center;padding:.75rem 1.4rem .75rem .75rem;margin-top:1.3rem;border-radius:20px}
+.aw-row .fr{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff;aspect-ratio:1.6}
+.aw-row .fr img{width:100%;height:100%;object-fit:cover;object-position:top}
+.aw-row small{display:block;font:600 .64rem var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.aw-row h4{font-size:1rem;color:var(--head);font-weight:600;line-height:1.3;margin-top:.2rem}
+.aw-row p{font-size:.82rem;color:var(--muted);margin-top:.25rem;line-height:1.45}
+.aw-row em{font:600 .8rem var(--display);font-style:normal;color:var(--muted);white-space:nowrap}
+
+/* certs + contact */
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.6rem;padding:1rem;align-items:center}
+.feat .fr{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+.feat h3{font-size:1.9rem;color:var(--head);font-weight:700;margin-top:.3rem}
+.feat .by{color:var(--muted);font-size:.9rem;margin:.2rem 0 .9rem}
+.feat .rows{margin-top:.8rem}
+.feat .rows em{font:600 .86rem var(--display);color:var(--head)}
+.feat .soft{font-size:.78rem;color:var(--muted);margin-top:.5rem}
+.hlist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1rem}
+.hc{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:.9rem;align-items:center;padding:.6rem .9rem .6rem .6rem;border-radius:20px}
+.hc .fr{aspect-ratio:1.414;border-radius:12px;overflow:hidden;background:#fff;position:relative;border:1px solid var(--line)}
+.hc .fr img{width:100%;height:100%;object-fit:cover}
+.hc .fr img.zoom{position:absolute;width:178%;height:auto;max-width:none;left:-53%;top:-10%;object-fit:initial}
+.hc small{display:block;font:600 .64rem var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.hc h4{font-size:.98rem;color:var(--head);font-weight:600;line-height:1.25;margin-top:.2rem}
+.hc p{font-size:.78rem;color:var(--muted);margin-top:.2rem;line-height:1.4}
+.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.cert{padding:.6rem .6rem 1rem}
+.cert .fr{aspect-ratio:1.42;border-radius:15px;overflow:hidden;background:#fff;position:relative;border:1px solid var(--line)}
+.cert .fr img{width:100%;height:100%;object-fit:cover}
+.cert .fr img.zoom{position:absolute;width:178%;height:auto;max-width:none;left:-53%;top:-10%;object-fit:initial}
+.cert h4{font-size:1.05rem;color:var(--head);margin:.85rem .4rem .15rem;font-weight:600}
+.cert p{font-size:.82rem;color:var(--muted);margin-inline:.4rem}
+.contact{padding:clamp(1.4rem,3vw,2.3rem);margin-top:1.4rem}
+.contact h2{font-size:clamp(2rem,3.8vw,2.8rem);color:var(--accent);font-weight:700}
+.contact .sub{color:var(--muted);margin-top:.45rem;max-width:60ch}
+.clist{margin-top:1.1rem}
+.crow{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:1rem;align-items:center;padding:.8rem 0;border-top:1px solid var(--line)}
+.ico{width:2.75rem;height:2.75rem;border-radius:.85rem;display:grid;place-items:center;color:#fff}
+.ico svg{width:1.3rem;height:1.3rem}
+.crow small{display:block;font:600 .66rem var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.crow span{font-weight:500;overflow-wrap:anywhere}
+.pill{min-height:2.75rem;padding:.45rem 1.15rem;border-radius:999px;border:1.5px solid var(--head);background:transparent;color:var(--head);font:500 .85rem var(--body);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem;white-space:nowrap}
+.pill:hover{background:var(--blue-soft)}
+footer.site{text-align:center;color:var(--muted);font-size:.82rem;padding:2.5rem 0 3rem;border-top:1px solid var(--line);margin-top:3rem}
+footer.site b{color:var(--head)}
+
+/* case studies */
+.case{display:none}
+.case.on{display:block}
+body.in-case .home{display:none}
+.chead{display:flex;align-items:flex-end;gap:1.3rem;padding-top:2.2rem;flex-wrap:wrap}
+.back{min-height:2.75rem;padding:.45rem 1.15rem;border-radius:999px;border:1px solid var(--line);background:var(--glass);box-shadow:var(--shadow);text-decoration:none;font-size:.85rem;display:inline-flex;align-items:center;gap:.4rem;margin-bottom:.2rem}
+.chead .eyebrow{margin-bottom:.45rem}
+.ctitle{font-size:clamp(2rem,4.6vw,3.3rem);color:var(--head);font-weight:700}
+.lede{font-size:1.06rem;max-width:68ch;margin-top:.9rem}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem;margin-top:1.1rem}
+.facts div{padding:.65rem .9rem;border-radius:16px;font-size:.82rem;line-height:1.4}
+.facts small{display:block;margin-bottom:.15rem}
+.links{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.cgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2rem;margin-top:1.6rem;align-items:start}
+.cgrid.even{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ctext{display:grid;gap:1.15rem;align-content:start}
+h3.dt{display:flex;align-items:center;gap:.5rem;font-size:1.18rem;color:var(--accent);font-weight:600;margin-bottom:.5rem}
+h3.dt::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:var(--yellow);flex:none}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding-left:2rem;margin-bottom:.5rem;font-size:.9rem;color:var(--muted)}
+.steps li::before{content:counter(s);position:absolute;left:0;top:.12rem;width:1.35rem;height:1.35rem;border-radius:50%;background:var(--blue);color:#fff;font:600 .72rem/1.35rem var(--display);text-align:center}
+.ticks{list-style:none;padding:0;margin:0}
+.ticks li{position:relative;padding-left:1.2rem;margin-bottom:.48rem;font-size:.9rem;color:var(--muted)}
+.ticks li::before{content:"";position:absolute;left:.1rem;top:.62em;width:.45rem;height:.45rem;border-radius:50%;background:var(--accent)}
+.ctext b,.ctext strong{color:var(--fg)}
+.ctext p{font-size:.92rem;color:var(--muted)}
+.reco{background:var(--yellow-soft);border-radius:18px;padding:1rem 1.2rem}
+.reco h3.dt::before{background:var(--accent)}
+.reco p,.reco li{color:var(--fg)!important}
+.note{font-size:.78rem!important}
+.cvis{display:grid;gap:1rem;align-content:start}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.6rem,1fr));gap:.7rem}
+.k3{grid-template-columns:repeat(3,minmax(0,1fr))}.k4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.side{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:1rem;align-items:start}
+.side .kpis{grid-template-columns:1fr}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.4rem}
+.flow div{position:relative;padding:.9rem 1.05rem;border-radius:16px;background:var(--glass);border:1px solid var(--glass-line)}
+.flow div+div::before{content:"\2192";position:absolute;left:-1.15rem;top:50%;transform:translateY(-50%);color:var(--accent);font-weight:600}
+.flow b{display:block;font:600 1.02rem var(--display);color:var(--head);margin-bottom:.2rem}
+.flow span{display:block;font-size:.8rem;color:var(--muted);line-height:1.45}
+.kpi{padding:.8rem 1rem;border-radius:18px}
+.kpi b{display:block;font:700 1.75rem/1 var(--display);color:var(--head)}
+.kpi b small{font-size:.55em;font-weight:500;color:var(--muted);margin-left:.12em}
+.kpi span{display:block;font-size:.75rem;color:var(--muted);line-height:1.35;margin-top:.35rem}
+figure.shot{margin:0;padding:.45rem;border-radius:18px;background:var(--frame);border:1px solid var(--line);box-shadow:var(--shadow)}
+figure.shot img{border-radius:12px;width:100%;background:#fff}
+.crop{border-radius:12px;overflow:hidden}
+.crop img{width:100%;height:100%;object-fit:cover;border-radius:0!important}
+figcaption{display:flex;gap:.6rem;align-items:baseline;font-size:.76rem;color:var(--muted);padding:.55rem .4rem .15rem;line-height:1.4}
+figcaption i{font-style:normal;font:600 .6rem var(--display);letter-spacing:.1em;text-transform:uppercase;background:var(--yellow-soft);color:var(--yellow-ink);padding:.18rem .55rem;border-radius:999px;white-space:nowrap}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:start}
+.icards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin-top:1rem}
+.ic{padding:1rem 1.1rem;border-radius:20px}
+.ic h4{font-size:1.02rem;color:var(--head);font-weight:600;margin-bottom:.35rem}
+.ic p{font-size:.82rem;color:var(--muted);line-height:1.5}
+.ic .so{margin-top:.6rem;padding-top:.55rem;border-top:1px dashed var(--line);font-size:.82rem}
+.ic .so b{color:var(--accent)}
+.h2s{font-size:clamp(1.6rem,3vw,2.2rem);color:var(--head);font-weight:700;padding-top:2.6rem;margin-bottom:1.1rem}
+.scroll{overflow-x:auto}
+table.mt{width:100%;border-collapse:collapse;font-size:.86rem}
+table.mt th{text-align:left;font:600 .66rem var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:.55rem .8rem;border-bottom:1.5px solid var(--head)}
+table.mt td{padding:.55rem .8rem;border-bottom:1px solid var(--line);color:var(--muted)}
+table.mt td+td,table.mt th+th{text-align:right;font-variant-numeric:tabular-nums}
+table.mt tr.best td{background:var(--yellow-soft);color:var(--fg);font-weight:600}
+.legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;padding:.9rem 1.1rem;font-size:.78rem;color:var(--muted);line-height:1.6}
+.legend b{color:var(--head)}
+.next{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:2.4rem;padding:1.1rem 1.4rem;text-decoration:none}
+.next b{font:700 1.15rem var(--display);color:var(--head)}
+
+/* mobile dock */
+.dock{display:none}
+@media screen and (max-width:1020px){
+  .trio,.works,.mini,.certs,.hlist{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .feat{grid-template-columns:1fr}
+  .icards,.flow{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cgrid,.cgrid.even{grid-template-columns:1fr}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media screen and (max-width:760px){
+  .nav{display:none}
+  .dock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:40;padding:.4rem;border-radius:24px;background:color-mix(in srgb,var(--bg) 84%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid var(--line);box-shadow:var(--shadow)}
+  .dock a{display:flex;flex-direction:column;align-items:center;gap:.1rem;padding:.45rem;border-radius:18px;text-decoration:none;font-size:.72rem;color:var(--muted);min-height:44px}
+  .dock a svg{width:1.3rem;height:1.3rem}
+  .dock a.on{background:var(--blue);color:#fff}
+  body{padding-bottom:6rem}
+  .profile{grid-template-columns:1fr}
+  .ph{width:min(80%,19rem)}
+  .trio,.works,.mini,.certs,.icards,.duo,.hlist,.awards{grid-template-columns:1fr}
+  .aw-row{grid-template-columns:1fr;padding:.75rem}
+  .hc{grid-template-columns:7.5rem minmax(0,1fr)}
+  .legend,.flow,.side{grid-template-columns:1fr}
+  .flow div+div::before{display:none}
+  .k4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats{gap:.5rem}
+  .stat{padding:.8rem}
+  .stat b{font-size:1.6rem}
+  .tag,.who{font-size:.85rem}
+  .crow{grid-template-columns:auto minmax(0,1fr)}
+  .crow .pill{grid-column:2;justify-self:start}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fan img{transition:none}.sp,.sp *{animation:none!important}}
+
+/* print = A4 landscape, one designed page per block */
+@page{size:297mm 210mm;margin:0}
+@media print{
+  html{font-size:12.4px;scroll-behavior:auto}
+  body{background:#fff}
+  .top{position:fixed;left:0;right:0;top:0;background:rgba(255,255,255,.9);-webkit-backdrop-filter:none;backdrop-filter:none}
+  .nav,.tog,.dock,.back,.next,.links .noprint,footer.site,.noprint{display:none!important}
+  .ponly{display:block;font-size:.8rem;color:var(--muted)}
+  .case{display:block!important}
+  body.in-case .home{display:block!important}
+  .wrap{max-width:none;padding-inline:3.4rem}
+  .pp{height:210mm;overflow:hidden;position:relative;padding-top:4.6rem;break-before:page}
+  .pp.first{break-before:auto}
+  .g,.lab,.kpi,.stat,.facts div{-webkit-backdrop-filter:none;backdrop-filter:none}
+  .fan img{transition:none}
+  .sp,.sp *{animation:none!important}
+  .hero{padding-top:2.2rem}
+  .profile{padding-block:2.2rem 0}
+  .ph{width:19rem}
+  .sect{padding-block:1.6rem 0}
+  .work{height:19.6rem}
+  .chead{padding-top:1.4rem}
+  .ctitle{font-size:2.8rem}
+  .aw .fr{aspect-ratio:2.25}
+  .awards{margin-top:1rem}
+  .trio .rows li{padding:.34rem 0}
+  .panel{margin-top:.8rem;padding:1rem 1.3rem}
+  .card{padding:1.1rem 1.3rem .9rem}
+  .lede{margin-top:.6rem}
+  .facts{margin-top:.8rem}
+  .cgrid{margin-top:1.2rem}
+  .ctext{gap:.9rem}
+  .sec{max-width:none;font-size:2.4rem}
+  .kpi{padding:.55rem .8rem}
+  .kpi b{font-size:1.5rem}
+  .kpi span{font-size:.7rem;margin-top:.25rem}
+  .work{height:21rem}
+  .fan{bottom:7.4rem;overflow:hidden}
+  .fan img{width:52%}
+  .fan img:nth-child(3){left:24%}
+  .fan.two img{width:58%}
+  .fan.one img{width:72%;left:14%}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a5b0ff"/><stop offset=".45" stop-color="#3d4fe0"/><stop offset="1" stop-color="#5a2fc9"/></linearGradient>
+    <linearGradient id="gY" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4b8"/><stop offset=".5" stop-color="#f6c630"/><stop offset="1" stop-color="#e8951c"/></linearGradient>
+    <linearGradient id="gP" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd3e2"/><stop offset=".5" stop-color="#ff6f98"/><stop offset="1" stop-color="#d63a6c"/></linearGradient>
+    <linearGradient id="gG" x1="0" y1="0" x2=".62" y2=".62"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="gI" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ffb8dc"/><stop offset=".5" stop-color="#b6f1ff"/><stop offset="1" stop-color="#d6c8ff"/></linearGradient>
+    <linearGradient id="iT" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3e7ff"/><stop offset="1" stop-color="#9aa6ff"/></linearGradient>
+    <linearGradient id="iL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b7cff"/><stop offset="1" stop-color="#3442c9"/></linearGradient>
+    <linearGradient id="iR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3442c9"/><stop offset="1" stop-color="#1a2868"/></linearGradient>
+    <linearGradient id="iPt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe3f7"/></linearGradient>
+    <linearGradient id="iT2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7d8cff"/><stop offset=".55" stop-color="#3442c9"/><stop offset="1" stop-color="#1a2868"/></linearGradient>
+    <linearGradient id="iDt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6c9"/><stop offset="1" stop-color="#f6c630"/></linearGradient>
+    <linearGradient id="iDs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f7c638"/><stop offset=".55" stop-color="#e8951c"/><stop offset="1" stop-color="#c97c12"/></linearGradient>
+    <linearGradient id="iH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3442c9"/><stop offset="1" stop-color="#1a2868"/></linearGradient>
+    <radialGradient id="iGl" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d8ecff"/></radialGradient>
+    <radialGradient id="iSh"><stop offset="0" stop-color="#1a2868" stop-opacity=".28"/><stop offset="1" stop-color="#1a2868" stop-opacity="0"/></radialGradient>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#atas"><i>AZ</i><span>Atika Zalfa Maulidia</span></a>
+    <div class="right">
+      <nav class="nav" aria-label="Navigasi utama">
+        <a href="#profil">Profil</a><a href="#keahlian">Keahlian</a><a href="#karya">Karya</a><a href="#penghargaan">Penghargaan</a><a href="#sertifikat">Sertifikat</a><a href="#organisasi">Organisasi</a><a href="#kontak">Kontak</a>
+      </nav>
+      <button class="tog" id="themeBtn" type="button" aria-label="Ganti mode terang atau gelap">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+      </button>
+      <span class="ponly">Portofolio 2026 &middot; Data Analyst &amp; Business Intelligence</span>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ================= HOME (bagian 1) ================= -->
+<div class="home">
+
+  <div class="pp first">
+    <section class="wrap hero" id="atas">
+      <div class="ttl">
+        <span class="tag"><i></i><b>2026</b></span>
+        <h1>PORTOFOLIO</h1>
+        <span class="cap c1"></span><span class="cap c2"></span>
+        <span class="who"><i></i><b>Atika Zalfa Maulidia</b></span>
+      </div>
+      <p class="role">Data Analyst &amp; Business Intelligence</p>
+      <p class="org">S1 Bisnis Digital &middot; Telkom University Surabaya</p>
+      <div class="rule"></div>
+    </section>
+
+    <section class="wrap profile" id="profil">
+      <div class="ph">
+        <div class="ring"><img src="assets/profile.jpg" alt="Foto Atika Zalfa Maulidia"></div>
+        <svg class="sp sp1" viewBox="43.4 29.8 63.2 106.6" aria-hidden="true"><ellipse cx="74.9" cy="130.4" rx="37.7" ry="7" fill="url(#iSh)"/><g><polygon points="47.4,100.5 87.9,123.8 87.9,128.4 47.4,105" fill="#c9cfee"/><polygon points="102.5,115.4 87.9,123.8 87.9,128.4 102.5,120" fill="#a9b1dd"/><polygon points="62,92 102.5,115.4 87.9,123.8 47.4,100.5" fill="url(#iPt)"/></g><g class="b b1"><polygon points="53.6,81.3 62.6,86.5 62.6,106 53.6,100.8" fill="url(#iL)"/><polygon points="71.6,81.3 62.6,86.5 62.6,106 71.6,100.8" fill="url(#iR)"/><polygon points="62.6,76.1 71.6,81.3 62.6,86.5 53.6,81.3" fill="url(#iT)"/></g><g class="b b2"><polygon points="65.9,74.1 74.9,79.3 74.9,113.1 65.9,107.9" fill="url(#iL)"/><polygon points="84,74.1 74.9,79.3 74.9,113.1 84,107.9" fill="url(#iR)"/><polygon points="74.9,68.9 84,74.1 74.9,79.3 65.9,74.1" fill="url(#iT)"/></g><g class="b b3"><polygon points="78.3,64.4 87.3,69.6 87.3,120.3 78.3,115.1" fill="url(#iL)"/><polygon points="96.3,64.4 87.3,69.6 87.3,120.3 96.3,115.1" fill="url(#iR)"/><polygon points="87.3,59.2 96.3,64.4 87.3,69.6 78.3,64.4" fill="url(#iT)"/></g><g class="ar"><path d="M62.6,64.4 L74.9,65 L87.3,43.6" transform="translate(0 2.6)" fill="none" stroke="#c97c12" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><polygon points="91.8,35.8 93.4,47.1 81.3,40.1" transform="translate(0 2.6)" fill="#c97c12" stroke="#c97c12" stroke-width="2" stroke-linejoin="round"/><path d="M62.6,64.4 L74.9,65 L87.3,43.6" fill="none" stroke="url(#gY)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><polygon points="91.8,35.8 93.4,47.1 81.3,40.1" fill="url(#gY)" stroke="#f6c630" stroke-width="2" stroke-linejoin="round"/></g></svg>
+        <svg class="sp sp2" viewBox="6 10 94 78" aria-hidden="true"><ellipse cx="50" cy="70" rx="42" ry="6" fill="url(#iSh)"/><path d="M42.9,59.6 A38 22 0 0 1 12,38 L12,49 A38 22 0 0 0 42.9,70.6 Z" fill="#1d2470"/><path d="M50,38 L88,38 L88,49 L50,49 Z" fill="#a3133a"/><path d="M50,38 L42.9,59.6 L42.9,70.6 L50,49 Z" fill="#2a3592"/><path d="M50,38 L42.9,59.6 A38 22 0 1 1 74.2,21 Z" fill="url(#iT2)"/><path d="M50,38 L74.2,21 A38 22 0 0 1 88,38 Z" fill="url(#gP)"/><g class="pop"><path d="M92.5,41.1 A38 22 0 0 1 47.3,62.7 L47.3,73.7 A38 22 0 0 0 92.5,52.1 Z" fill="#d9841a"/><path d="M54.5,41.1 L47.3,62.7 L47.3,73.7 L54.5,52.1 Z" fill="#c97c12"/><path d="M54.5,41.1 L92.5,41.1 A38 22 0 0 1 47.3,62.7 Z" fill="url(#gY)"/></g><ellipse cx="38" cy="29" rx="16" ry="6" fill="url(#gG)" opacity=".55"/></svg>
+        <svg class="sp sp3" viewBox="6 4 78 108" aria-hidden="true"><ellipse cx="45" cy="97" rx="34" ry="6" fill="url(#iSh)"/><g class="d d1"><path d="M13,68 L13,85 A32 10 0 0 0 77,85 L77,68 A32 10 0 0 1 13,68 Z" fill="url(#iDs)"/><circle cx="59" cy="85.14999999999999" r="2" fill="#fff" opacity=".9"/><circle cx="66" cy="84.24999999999999" r="2" fill="#fff" opacity=".9"/><ellipse cx="45" cy="68" rx="32" ry="10" fill="url(#iDt)"/><ellipse cx="45" cy="68" rx="25" ry="6.8" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.2"/></g><g class="d d2"><path d="M13,46 L13,63 A32 10 0 0 0 77,63 L77,46 A32 10 0 0 1 13,46 Z" fill="url(#iDs)"/><circle cx="59" cy="63.150000000000006" r="2" fill="#fff" opacity=".9"/><circle cx="66" cy="62.25000000000001" r="2" fill="#fff" opacity=".9"/><ellipse cx="45" cy="46" rx="32" ry="10" fill="url(#iDt)"/><ellipse cx="45" cy="46" rx="25" ry="6.8" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.2"/></g><g class="d d3"><path d="M13,24 L13,41 A32 10 0 0 0 77,41 L77,24 A32 10 0 0 1 13,24 Z" fill="url(#iDs)"/><circle cx="59" cy="41.150000000000006" r="2" fill="#fff" opacity=".9"/><circle cx="66" cy="40.25000000000001" r="2" fill="#fff" opacity=".9"/><ellipse cx="45" cy="24" rx="32" ry="10" fill="url(#iDt)"/><ellipse cx="45" cy="24" rx="25" ry="6.8" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.2"/></g></svg>
+        <svg class="sp sp4" viewBox="4 4 96 96" aria-hidden="true"><g class="mg"><g transform="translate(63 63) rotate(-45)"><rect x="-8" y="4" width="16" height="34" rx="8" fill="url(#iH)"/><rect x="-5" y="8" width="4" height="26" rx="2" fill="#fff" opacity=".35"/><rect x="-10" y="0" width="20" height="9" rx="3" fill="url(#gP)"/></g><circle cx="42" cy="42" r="29" fill="url(#iGl)"/><rect x="27" y="44" width="7" height="12" rx="1.5" fill="#3d4fe0"/><rect x="38" y="36" width="7" height="20" rx="1.5" fill="#5a6cf0"/><rect x="49" y="29" width="7" height="27" rx="1.5" fill="#1d2470"/><polyline points="24,40 35,32 46,35 60,22" fill="none" stroke="#c41230" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="42" cy="42" r="29" fill="none" stroke="#a3133a" stroke-width="10" transform="translate(1.5 2)"/><circle cx="42" cy="42" r="29" fill="none" stroke="url(#gP)" stroke-width="10"/><path d="M24 26 A24 24 0 0 1 40 17" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity=".85"/></g></svg>
+      </div>
+      <div class="bio">
+        <p class="eyebrow">Profil diri</p>
+        <h2>Atika Zalfa Maulidia</h2>
+        <p class="lead">Mahasiswa semester 5 S1 Bisnis Digital <b>Telkom University Surabaya</b> (angkatan 2024), lulusan <b>Data Analyst Bootcamp Harisenin</b> dengan IPK 4,00, finalis <b>Equity Research Kalijaga Capital Festival 2026</b>, dan semifinalis <b>GIVA Innovation Challenge 2026</b>. Saya mengolah data mentah menjadi dashboard, model prediksi, dan rekomendasi bisnis yang bisa langsung dijalankan, mulai dari data HR dan ulasan pelanggan sampai risiko kredit paylater. Setiap analisis saya tutup dengan pertanyaan: <b>lalu apa yang harus dilakukan?</b></p>
+        <div class="edu g"><b>Telkom University Surabaya</b><span>S1 Bisnis Digital &middot; 2024 sampai sekarang &middot; Semester 5</span></div>
+        <div class="stats">
+          <div class="stat g"><b>6</b><span>studi kasus, dari pertanyaan bisnis sampai rekomendasi</span></div>
+          <div class="stat g"><b>13.700+</b><span>baris data dibersihkan, dianalisis, dan dimodelkan</span></div>
+          <div class="stat g"><b>4</b><span>sertifikasi data analyst, BI, dan SQL</span></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="pp">
+    <section class="wrap sect" id="keahlian">
+      <div class="trio">
+        <article class="card g g-blue">
+          <h3>Studi kasus</h3>
+          <ul class="rows">
+            <li><a href="#cs-hr">HR Analytics Dashboard</a><em>Sem. 4</em></li>
+            <li><a href="#cs-paylater">Risiko gagal bayar paylater</a><em>Sem. 5</em></li>
+            <li><a href="#cs-ecommerce">Keberhasilan produk e-commerce</a><em>Sem. 5</em></li>
+            <li><a href="#cs-forecast">Forecasting kedai kopi</a><em>Sem. 5</em></li>
+            <li><a href="#cs-sentimen">Sentimen ulasan Google Maps</a><em>Sem. 5</em></li>
+            <li><a href="#cs-plssem">Paylater &amp; tekanan finansial</a><em>Sem. 5</em></li>
+          </ul>
+        </article>
+        <article class="card g g-yel">
+          <h3>Sertifikasi</h3>
+          <ul class="rows">
+            <li><span>Data Analyst Bootcamp<small>Harisenin.com &middot; IPK 4,00</small></span><em>Sep 2026</em></li>
+            <li><span>Business Intelligence for Beginners<small>Great Learning</small></span><em>Apr 2026</em></li>
+            <li><span>Fundamentals of Database: What is SQL?<small>Simplilearn SkillUp</small></span><em>Okt 2025</em></li>
+            <li><span>SQL for Beginners<small>Alison &middot; nilai 80%</small></span><em>2025</em></li>
+          </ul>
+        </article>
+        <article class="card g g-lav">
+          <h3>Organisasi</h3>
+          <ul class="rows">
+            <li><span>Junior Staff Human Resources<small>HMBD Telkom University Surabaya</small></span><em>2024/25</em></li>
+            <li><span>Koordinator Divisi Acara<small>Digitopia Fair 3.0</small></span><em>2025</em></li>
+            <li><span>Koordinator Dekorasi<small>Digivolution 5.0</small></span><em>2025</em></li>
+            <li><span>Anggota Acara<small>Opening Lecture Bisnis Digital</small></span><em>2025</em></li>
+            <li><span>Anggota Divisi Acara<small>Olahrasa HMBD</small></span><em>Mei 2025</em></li>
+            <li><span>Volunteer<small>Peduly: Berkarya Tanpa Suara</small></span><em>Jan 2026</em></li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="panel g g-yel">
+        <h3>Tools</h3>
+        <div class="apps">
+          <div class="app"><i><img src="assets/tool_python.png" alt=""></i>Python</div>
+          <div class="app"><i class="wide"><img src="assets/tool_colab.png" alt=""></i>Google Colab</div>
+          <div class="app"><i><img src="assets/tool_looker.png" alt=""></i>Looker Studio</div>
+          <div class="app"><i><img src="assets/tool_powerbi.png" alt=""></i>Power BI</div>
+          <div class="app"><i><img src="assets/tool_excel.png" alt=""></i>Excel &amp; Sheets</div>
+          <div class="app"><i class="wide"><img src="assets/tool_mysql.png" alt=""></i>MySQL</div>
+          <div class="app"><i class="xs"><img src="assets/tool_spss.png" alt=""></i>SPSS</div>
+          <div class="app"><i class="xs"><img src="assets/tool_smartpls.png" alt=""></i>SmartPLS</div>
+          <div class="app"><i class="full"><img src="assets/tool_vensim.png" alt=""></i>Vensim</div>
+        </div>
+      </div>
+
+      <div class="panel g g-lav">
+        <h3>Keahlian</h3>
+        <div class="chips">
+          <span class="chip">Data cleaning</span><span class="chip">Dashboard &amp; KPI</span><span class="chip">Exploratory data analysis</span><span class="chip">Naive Bayes &amp; Decision Tree</span><span class="chip">Forecasting Holt-Winters</span><span class="chip">Analisis sentimen</span><span class="chip">PLS-SEM</span><span class="chip">Regresi &amp; uji asumsi</span><span class="chip">SQL &amp; ERD</span><span class="chip">AHP</span><span class="chip">System dynamics</span><span class="chip">Valuasi DCF</span><span class="chip">Data storytelling</span>
+        </div>
+      </div>
+
+      <div class="panel g g-blue">
+        <h3>Cara kerja</h3>
+        <div class="flow">
+          <div><b>Pertanyaan bisnis</b><span>Merumuskan keputusan yang perlu diambil dan metrik keberhasilannya.</span></div>
+          <div><b>Data bersih</b><span>Audit null, duplikat, outlier, dan label yang tidak konsisten.</span></div>
+          <div><b>Analisis</b><span>EDA, uji statistik, model ML, atau forecasting yang sesuai.</span></div>
+          <div><b>Rekomendasi</b><span>Dashboard, insight, dan langkah yang bisa langsung dijalankan.</span></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="pp">
+    <section class="wrap sect" id="karya">
+      <p class="eyebrow">Karya</p>
+      <h2 class="sec">Enam studi kasus, dari pertanyaan bisnis sampai rekomendasi</h2>
+      <div class="works">
+        <a class="work w-navy" href="#cs-hr">
+          <div class="fan"><img src="assets/looker_career.jpg" alt=""><img src="assets/looker_perf.jpg" alt=""><img src="assets/looker_profile.jpg" alt=""></div>
+          <div class="lab"><small>Business intelligence &middot; Tim</small><strong>HR Analytics Dashboard <span aria-hidden="true">&rarr;</span></strong><em>200 sel bermasalah jadi 0 &middot; 3 dashboard</em></div>
+        </a>
+        <a class="work w-yel" href="#cs-paylater">
+          <div class="fan"><img class="ct" src="assets/pl_job.png" alt=""><img class="ct" src="assets/pl_scen.png" alt=""><img class="ct" src="assets/pl_heatmap.png" alt=""></div>
+          <div class="lab"><small>Machine learning &middot; Individu</small><strong>Risiko Gagal Bayar Paylater <span aria-hidden="true">&rarr;</span></strong><em>Recall 93% pada 10.345 pengguna</em></div>
+        </a>
+        <a class="work w-red" href="#cs-ecommerce">
+          <div class="fan"><img src="assets/ec_tree.jpg" alt=""><img src="assets/ec_heat.jpg" alt=""><img src="assets/ec_compare.jpg" alt=""></div>
+          <div class="lab"><small>Machine learning &middot; Individu</small><strong>Produk E-Commerce Sukses <span aria-hidden="true">&rarr;</span></strong><em>Akurasi 84,7% &middot; AUC 0,93</em></div>
+        </a>
+        <a class="work w-lav" href="#cs-forecast">
+          <div class="fan two"><img class="ct" src="assets/fc_test.png" alt=""><img class="ct" src="assets/fc_2026.png" alt=""></div>
+          <div class="lab"><small>Forecasting &middot; Individu</small><strong>Penjualan Kedai Kopi 2026 <span aria-hidden="true">&rarr;</span></strong><em>MAPE 2,8% (baseline 8,3%)</em></div>
+        </a>
+        <a class="work w-yel" href="#cs-sentimen">
+          <div class="fan two"><img class="ct" src="assets/st_bar.png" alt=""><img class="ct" src="assets/st_wc.jpg" alt=""></div>
+          <div class="lab"><small>NLP &middot; Individu</small><strong>Sentimen Ulasan Kafe <span aria-hidden="true">&rarr;</span></strong><em>94,4% positif &middot; 4 keluhan prioritas</em></div>
+        </a>
+        <a class="work w-navy" href="#cs-plssem">
+          <div class="fan one"><img class="ct" src="assets/pls_model.png" alt=""></div>
+          <div class="lab"><small>Riset kuantitatif &middot; Tim</small><strong>Paylater &amp; Tekanan Finansial <span aria-hidden="true">&rarr;</span></strong><em>&beta; 0,401 &middot; 230 responden</em></div>
+        </a>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- ================= STUDI KASUS ================= -->
+
+<!-- 01 HR -->
+<article class="case" id="cs-hr">
+  <div class="pp">
+    <div class="wrap">
+      <div class="chead">
+        <a class="back" href="#karya"><span aria-hidden="true">&larr;</span> Kembali</a>
+        <div><p class="eyebrow">Karya &middot; Business intelligence</p><h2 class="ctitle">HR Analytics Dashboard PT DigiPeople</h2></div>
+      </div>
+      <p class="lede">Data HR mentah yang berantakan saya rapikan, lalu saya sajikan sebagai dashboard yang bisa dibaca manajemen dalam hitungan menit.</p>
+      <div class="facts">
+        <div class="g"><small class="lbl">Peran</small>Visualisasi dashboard &amp; insight, tim 5 orang</div>
+        <div class="g"><small class="lbl">Tools</small>Google Sheets, Google Looker Studio</div>
+        <div class="g"><small class="lbl">Data</small>735 karyawan &times; 27 kolom</div>
+        <div class="g"><small class="lbl">Konteks</small>Final project Business Intelligence, Sem. 4 &middot; <a href="https://lookerstudio.google.com/reporting/f84cdece-1ef2-4969-b85b-c4c6d6860099" target="_blank" rel="noopener">Buka dashboard &#8599;</a></div>
+      </div>
+      <div class="cgrid" style="grid-template-columns:minmax(0,4fr) minmax(0,6fr)">
+        <div class="ctext">
+          <div><h3 class="dt">Masalah</h3><p>Label ganda ("M" vs "Male"), nilai mustahil (3000 pada skala 1 sampai 5), dan sel kosong membuat data belum bisa dianalisis, padahal manajemen butuh gambaran cepat soal profil, karier, dan performa karyawan.</p></div>
+          <div><h3 class="dt">Pendekatan</h3>
+            <ol class="steps">
+              <li><b>Audit kualitas:</b> 96 sel null, 46 error, dan 58 anomali ditemukan.</li>
+              <li><b>Imputasi tanpa membuang baris:</b> modus untuk kategorik, median untuk numerik, plus standarisasi label.</li>
+              <li><b>Tiga halaman dashboard:</b> Employee Profile, Career, dan Performance.</li>
+              <li><b>Insight dan storytelling</b> di setiap visual sebagai dasar rekomendasi HR.</li>
+            </ol>
+          </div>
+          <div class="kpis" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+            <div class="kpi g"><b>200 <small>&rarr; 0</small></b><span>sel bermasalah setelah normalisasi</span></div>
+            <div class="kpi g"><b>735<small>/735</small></b><span>baris dipertahankan lewat imputasi</span></div>
+            <div class="kpi g"><b>3</b><span>halaman dashboard interaktif</span></div>
+            <div class="kpi g"><b>12</b><span>kota asal karyawan dipetakan</span></div>
+          </div>
+        </div>
+        <div class="cvis">
+          <figure class="shot"><img src="assets/looker_profile.jpg" alt="Dashboard Employee Profile di Looker Studio"><figcaption><i>Asli</i>Employee Profile: 4 scorecard KPI, komposisi gender dan status pernikahan, distribusi usia, serta peta persebaran karyawan per kota asal di Jawa Timur.</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="pp">
+    <div class="wrap">
+      <h2 class="h2s">Dari dashboard ke keputusan SDM</h2>
+      <div class="duo">
+        <figure class="shot"><img src="assets/looker_career.jpg" alt="Dashboard Employee Career"><figcaption><i>Asli</i>Employee Career: masa kerja, level jabatan, dan lama bersama manajer.</figcaption></figure>
+        <figure class="shot"><img src="assets/looker_perf.jpg" alt="Dashboard Employee Performance"><figcaption><i>Asli</i>Employee Performance: overtime, teamwork, kedisiplinan, rating, dan kenaikan gaji.</figcaption></figure>
+      </div>
+      <div class="icards">
+        <div class="ic g g-blue"><h4>Overtime berdampak ganda</h4><p>29,8% karyawan lembur. Teamwork mereka lebih tinggi (2,86 vs 2,64), tetapi kedisiplinan lebih rendah (2,68 vs 2,79).</p><p class="so"><b>Rekomendasi:</b> tetapkan batas wajar jam lembur.</p></div>
+        <div class="ic g g-yel"><h4>Reward selaras kinerja</h4><p>Rating 4 mendapat rata-rata kenaikan gaji 21,9%, rating 3 hanya 14%. Celahnya bisa menurunkan motivasi kinerja menengah.</p><p class="so"><b>Rekomendasi:</b> imbangi dengan pengembangan yang merata.</p></div>
+        <div class="ic g g-lav"><h4>Jalur karier tidak merata</h4><p>Business Development (122 orang) punya rata-rata JobLevel terendah, 1,9; Technopreneur tertinggi, 2,13.</p><p class="so"><b>Rekomendasi:</b> evaluasi jalur promosi Business Development.</p></div>
+        <div class="ic g g-blue"><h4>Bergantung pada satu daerah</h4><p>Madiun menyumbang karyawan terbanyak (72 orang) dari 12 kota asal, sehingga rekrutmen rawan bergantung pada satu sumber.</p><p class="so"><b>Rekomendasi:</b> diversifikasi kanal dan wilayah rekrutmen.</p></div>
+      </div>
+      <a class="next g" href="#cs-paylater"><span class="lbl">Studi kasus berikutnya</span><b>Risiko gagal bayar paylater &rarr;</b></a>
+    </div>
+  </div>
+</article>
+
+<!-- 02 PAYLATER -->
+<article class="case" id="cs-paylater">
+  <div class="pp">
+    <div class="wrap">
+      <div class="chead">
+        <a class="back" href="#karya"><span aria-hidden="true">&larr;</span> Kembali</a>
+        <div><p class="eyebrow">Karya &middot; Machine learning &middot; Risiko kredit</p><h2 class="ctitle">Prediksi Risiko Gagal Bayar Paylater</h2></div>
+      </div>
+      <p class="lede">Seberapa jauh usia, pekerjaan, lokasi, dan segmen pelanggan bisa menyaring calon pengguna BNPL yang berisiko gagal bayar?</p>
+      <div class="facts">
+        <div class="g"><small class="lbl">Peran</small>Individu: analisis, pemodelan, laporan</div>
+        <div class="g"><small class="lbl">Tools</small>Python (pandas, scikit-learn, seaborn), Colab</div>
+        <div class="g"><small class="lbl">Data</small>BNPL Credit Risk (Kaggle), 10.345 baris &times; 17 variabel</div>
+        <div class="g"><small class="lbl">Konteks</small>UTS Business Analysis, Sem. 5</div>
+      </div>
+      <div class="cgrid">
+        <div class="ctext">
+          <div><h3 class="dt">Pendekatan</h3>
+            <ol class="steps">
+              <li>EDA default rate per usia, pekerjaan, lokasi, dan segmen, plus heatmap silang.</li>
+              <li>One-hot encoding dan split 70:30 <i>stratified</i> (proporsi gagal bayar tetap 39%).</li>
+              <li>Decision Tree (depth 4, <i>balanced</i>) vs Naive Bayes, dengan dan tanpa variabel segmen.</li>
+            </ol>
+          </div>
+          <div><h3 class="dt">Temuan</h3>
+            <ul class="ticks">
+              <li>Default rate <b>39,1%</b>. Unemployed (48,7%) dan Student (48,6%) jauh di atas Self-Employed (26,2%).</li>
+              <li>Usia 18 sampai 25 paling berisiko (45,8%); lokasi nyaris tak berpengaruh (selisih 2,2 poin).</li>
+              <li>Kedua model menangkap <b>92 sampai 93%</b> pengguna gagal bayar (AUC 0,67). Tanpa segmen, AUC turun ke 0,62.</li>
+            </ul>
+          </div>
+          <div class="reco"><h3 class="dt">Rekomendasi</h3><p>Pakai model sebagai <b>filter awal ber-recall tinggi</b>, lalu lengkapi keputusan kredit dengan data finansial seperti pendapatan dan skor kredit.</p></div>
+          <div class="kpis k3">
+            <div class="kpi g"><b>93<small>%</small></b><span>recall Decision Tree</span></div>
+            <div class="kpi g"><b>0,67</b><span>ROC-AUC skenario lengkap</span></div>
+            <div class="kpi g"><b>22,5 <small>poin</small></b><span>selisih Unemployed vs Self-Employed</span></div>
+          </div>
+        </div>
+        <div class="cvis">
+          <figure class="shot"><img src="assets/pl_heatmap.png" alt="Heatmap default rate per pekerjaan, usia, dan lokasi"><figcaption><i>Asli</i>Output notebook: default rate (%) per pekerjaan &times; usia dan &times; lokasi.</figcaption></figure>
+          <div class="duo">
+            <figure class="shot"><img src="assets/pl_job.png" alt="Default rate per jenis pekerjaan"><figcaption><i>Asli</i>Default rate per pekerjaan.</figcaption></figure>
+            <figure class="shot"><img src="assets/pl_scen.png" alt="Perbandingan skenario model"><figcaption><i>Asli</i>Skenario lengkap vs tanpa segmen.</figcaption></figure>
+          </div>
+        </div>
+      </div>
+      <a class="next g" href="#cs-ecommerce"><span class="lbl">Studi kasus berikutnya</span><b>Keberhasilan produk e-commerce &rarr;</b></a>
+    </div>
+  </div>
+</article>
+
+<!-- 03 E-COMMERCE -->
+<article class="case" id="cs-ecommerce">
+  <div class="pp">
+    <div class="wrap">
+      <div class="chead">
+        <a class="back" href="#karya"><span aria-hidden="true">&larr;</span> Kembali</a>
+        <div><p class="eyebrow">Karya &middot; Machine learning &middot; Analitik produk</p><h2 class="ctitle">Apa yang Membuat Produk E-Commerce Sukses?</h2></div>
+      </div>
+      <p class="lede">Hanya 43% produk tergolong sukses. Bisnis butuh cara cepat menilai peluang produk sebelum mengeluarkan anggaran promosi besar.</p>
+      <div class="facts">
+        <div class="g"><small class="lbl">Peran</small>Individu: analisis, pemodelan, presentasi</div>
+        <div class="g"><small class="lbl">Tools</small>Python (pandas, scikit-learn), Colab</div>
+        <div class="g"><small class="lbl">Data</small>Product Sales &amp; Marketing (Kaggle), 500 produk &times; 14 variabel</div>
+        <div class="g"><small class="lbl">Konteks</small>UTS Business Analysis, Sem. 5 &middot; <a href="https://colab.research.google.com/drive/1omp0JqdICPv1CNkHz6SdQEj5CGPIBv_1?usp=sharing" target="_blank" rel="noopener">Colab &#8599;</a> &middot; <a href="https://www.kaggle.com/datasets/utkarshshrivastav07/product-sales-and-marketing-analytics-dataset" target="_blank" rel="noopener">Dataset &#8599;</a></div>
+      </div>
+      <div class="cgrid">
+        <div class="ctext">
+          <div><h3 class="dt">Pendekatan</h3>
+            <ol class="steps">
+              <li>Target <i>success_flag</i> (Success_Percentage &ge; 50); data bersih, 0 missing dan 0 duplikat.</li>
+              <li>One-hot menjadi 16 fitur, split 70:30 stratified (350 latih, 150 uji).</li>
+              <li>Naive Bayes vs Decision Tree, dengan dan tanpa Sales_Level.</li>
+            </ol>
+          </div>
+          <div><h3 class="dt">Temuan</h3>
+            <ul class="ticks">
+              <li>Rating 4 sampai 5: success rate <b>75,4%</b>, dibanding 16,9% pada rating 1 sampai 2.</li>
+              <li>Diskon 40 sampai 50%: <b>60,9%</b> vs 27,1% pada diskon 0 sampai 10%, tetapi efeknya beda per kategori (Sports &amp; Outdoors hanya 37,5%).</li>
+              <li>Naive Bayes unggul di semua metrik; tanpa data penjualan pun AUC tetap 0,76 sampai 0,82.</li>
+            </ul>
+          </div>
+          <div class="reco"><h3 class="dt">Rekomendasi</h3><p>Perbaiki kualitas dan rating sebelum menambah promosi, atur diskon per kategori sesuai margin, pakai Naive Bayes untuk skrining produk baru dan Decision Tree untuk menjelaskan aturannya.</p></div>
+          <div class="kpis k4">
+            <div class="kpi g"><b>84,7<small>%</small></b><span>akurasi Naive Bayes</span></div>
+            <div class="kpi g"><b>83,6<small>%</small></b><span>precision</span></div>
+            <div class="kpi g"><b>0,93</b><span>ROC-AUC (DT 0,84)</span></div>
+            <div class="kpi g"><b>0,68</b><span>Cohen's Kappa</span></div>
+          </div>
+        </div>
+        <div class="cvis">
+          <figure class="shot"><div class="crop" style="aspect-ratio:3.3"><img src="assets/ec_compare.jpg" style="object-position:50% 39%" alt="Perbandingan metrik Decision Tree dan Naive Bayes"></div><figcaption><i>Asli</i>Slide presentasi: tabel dan grafik metrik Decision Tree vs Naive Bayes.</figcaption></figure>
+          <figure class="shot"><div class="crop" style="aspect-ratio:3"><img src="assets/ec_tree.jpg" style="object-position:50% 49%" alt="Pohon keputusan"></div><figcaption><i>Asli</i>Pohon keputusan: High Sales, diskon di atas 19%, dan rating di atas 2,75 hampir pasti sukses.</figcaption></figure>
+        </div>
+      </div>
+      <a class="next g" href="#cs-forecast"><span class="lbl">Studi kasus berikutnya</span><b>Forecasting kedai kopi &rarr;</b></a>
+    </div>
+  </div>
+</article>
+
+<!-- 04 FORECAST -->
+<article class="case" id="cs-forecast">
+  <div class="pp">
+    <div class="wrap">
+      <div class="chead">
+        <a class="back" href="#karya"><span aria-hidden="true">&larr;</span> Kembali</a>
+        <div><p class="eyebrow">Karya &middot; Forecasting &middot; Perencanaan stok</p><h2 class="ctitle">Forecasting Penjualan Kedai Kopi 2026</h2></div>
+      </div>
+      <p class="lede">Berapa cup yang terjual tiap bulan di 2026, dan berapa biji kopi yang perlu disiapkan agar stok tidak kurang atau berlebih?</p>
+      <div class="facts">
+        <div class="g"><small class="lbl">Peran</small>Individu: cleaning, pemodelan, laporan</div>
+        <div class="g"><small class="lbl">Tools</small>Python (pandas, statsmodels), Colab</div>
+        <div class="g"><small class="lbl">Data</small>1.833 baris penjualan harian, 2021 sampai 2025</div>
+        <div class="g"><small class="lbl">Konteks</small>Praktikum Business Analysis, Modul 10</div>
+      </div>
+      <div class="cgrid even">
+        <div class="ctext">
+          <div><h3 class="dt">Pendekatan</h3>
+            <ol class="steps">
+              <li>Cleaning: 7 baris ganda dihapus, 5 salah input dideteksi (&gt; 3&times; median bergerak 30 hari), 23 nilai kosong diisi.</li>
+              <li>Agregasi menjadi 60 bulan; latih 2021 sampai 2024, uji pada 2025.</li>
+              <li>Holt-Winters (tren + musiman aditif) vs dua baseline, diukur dengan MAE dan MAPE.</li>
+            </ol>
+          </div>
+          <div><h3 class="dt">Hasil uji pada data 2025</h3>
+            <div class="scroll g" style="padding:.3rem .5rem">
+              <table class="mt">
+                <thead><tr><th>Model</th><th>MAE (cup)</th><th>MAPE</th></tr></thead>
+                <tbody>
+                  <tr class="best"><td>Holt-Winters (tren aditif)</td><td>132,3</td><td>2,8%</td></tr>
+                  <tr><td>Holt-Winters tanpa tren</td><td>204,0</td><td>4,0%</td></tr>
+                  <tr><td>Rata-rata 3 bulan</td><td>408,8</td><td>8,3%</td></tr>
+                  <tr><td>Sama dengan tahun lalu</td><td>438,0</td><td>8,5%</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="reco"><h3 class="dt">Rekomendasi</h3><p>Siapkan sekitar <b>1,23 ton biji kopi</b> untuk 2026 (68.607 cup &times; 18 g) plus cadangan, dengan stok terbesar menjelang Desember dan paling ramping di Februari.</p></div>
+          <div class="kpis k3">
+            <div class="kpi g"><b>2,8<small>%</small></b><span>MAPE, 3&times; lebih akurat dari baseline</span></div>
+            <div class="kpi g"><b>68.607</b><span>ramalan cup terjual 2026</span></div>
+            <div class="kpi g"><b>35</b><span>baris bermasalah ditangani</span></div>
+          </div>
+        </div>
+        <div class="cvis">
+          <figure class="shot"><img src="assets/fc_test.png" alt="Ramalan 2025 dibanding data aktual"><figcaption><i>Asli</i>Validasi 2025: garis Holt-Winters paling dekat dengan data aktual.</figcaption></figure>
+          <figure class="shot"><img src="assets/fc_2026.png" alt="Ramalan penjualan 2026"><figcaption><i>Asli</i>Ramalan 2026: tren naik dengan puncak musiman di akhir tahun.</figcaption></figure>
+        </div>
+      </div>
+      <a class="next g" href="#cs-sentimen"><span class="lbl">Studi kasus berikutnya</span><b>Sentimen ulasan Google Maps &rarr;</b></a>
+    </div>
+  </div>
+</article>
+
+<!-- 05 SENTIMEN -->
+<article class="case" id="cs-sentimen">
+  <div class="pp">
+    <div class="wrap">
+      <div class="chead">
+        <a class="back" href="#karya"><span aria-hidden="true">&larr;</span> Kembali</a>
+        <div><p class="eyebrow">Karya &middot; NLP &middot; Customer insight</p><h2 class="ctitle">Sentimen Ulasan Google Maps Redback Specialty Coffee</h2></div>
+      </div>
+      <p class="lede">Apa yang paling dipuji dan dikeluhkan pelanggan, dari ulasan campuran bahasa Indonesia dan Inggris?</p>
+      <div class="facts">
+        <div class="g"><small class="lbl">Peran</small>Individu: scraping, preprocessing, analisis</div>
+        <div class="g"><small class="lbl">Tools</small>Python (regex, pandas, WordCloud), Google Maps Reviews Scraper</div>
+        <div class="g"><small class="lbl">Data</small>100 ulasan hasil scraping, 72 berisi teks</div>
+        <div class="g"><small class="lbl">Konteks</small>Praktikum Business Analysis, Modul 9 &middot; <a href="https://colab.research.google.com/drive/1rCLButDluou3aN0UTNIGnOyP6F2hkEEU?usp=sharing" target="_blank" rel="noopener">Colab &#8599;</a></div>
+      </div>
+      <div class="cgrid">
+        <div class="ctext">
+          <div><h3 class="dt">Pendekatan</h3>
+            <ol class="steps">
+              <li>Cleaning 100 menjadi 72 ulasan; huruf kecil, hapus emoji dan URL, "gwooddddd" menjadi "good", slang "gk" menjadi "tidak".</li>
+              <li>Skor leksikon dengan penanganan negasi: "tidak ramah" bernilai &minus;1.</li>
+              <li>Audit label netral, lalu kamus diperluas: +27 kata positif, +7 negatif, +16 stopword.</li>
+            </ol>
+          </div>
+          <div><h3 class="dt">Temuan</h3>
+            <ul class="ticks">
+              <li>Label netral turun dari 23 ke 2. Hasil akhir: <b>68 positif (94,4%)</b>, 2 negatif, 2 netral.</li>
+              <li>Paling dipuji: rasa ("enak", 25 kali), pelayanan (21), tempat nyaman, dan pemandangan.</li>
+              <li>Keluhan: pesanan take-away tidak lengkap, tunggu lama, harga dibanding rasa, kebersihan ruang salat.</li>
+            </ul>
+          </div>
+          <div class="reco"><h3 class="dt">Rekomendasi</h3><p>Cek ulang pesanan bawa pulang, percepat penyajian, tinjau harga terhadap rasa, dan rawat ruang salat, sambil mempertahankan pelayanan dan suasana.</p></div>
+          <p class="note">Catatan: label belum dibandingkan dengan pelabelan manual, jadi akurasinya belum terukur.</p>
+        </div>
+        <div class="cvis">
+          <figure class="shot"><img src="assets/st_wc.jpg" alt="Word cloud per sentimen"><figcaption><i>Asli</i>Word cloud final per sentimen setelah kamus diperluas.</figcaption></figure>
+          <div class="side">
+            <figure class="shot"><img src="assets/st_bar.png" alt="Jumlah ulasan sebelum dan sesudah pengembangan kamus"><figcaption><i>Asli</i>Jumlah ulasan per label, sebelum vs sesudah kamus diperbaiki.</figcaption></figure>
+          <div class="kpis">
+              <div class="kpi g"><b>94,4<small>%</small></b><span>ulasan positif</span></div>
+              <div class="kpi g"><b>23 <small>&rarr; 2</small></b><span>label netral yang ternyata keliru</span></div>
+              <div class="kpi g"><b>4</b><span>keluhan prioritas untuk pengelola</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="next g" href="#cs-plssem"><span class="lbl">Studi kasus berikutnya</span><b>Paylater dan tekanan finansial &rarr;</b></a>
+    </div>
+  </div>
+</article>
+
+<!-- 06 PLS-SEM -->
+<article class="case" id="cs-plssem">
+  <div class="pp">
+    <div class="wrap">
+      <div class="chead">
+        <a class="back" href="#karya"><span aria-hidden="true">&larr;</span> Kembali</a>
+        <div><p class="eyebrow">Karya &middot; Riset kuantitatif &middot; PLS-SEM</p><h2 class="ctitle">Paylater dan Tekanan Finansial Mahasiswa Surabaya</h2></div>
+      </div>
+      <p class="lede">Pembiayaan BNPL tumbuh 36,57% YoY, sementara literasi keuangan mahasiswa (62,72%) di bawah rata-rata nasional (69,57%). Apa pendorong pemakaian paylater, dan apakah berujung pada tekanan finansial?</p>
+      <div class="facts">
+        <div class="g"><small class="lbl">Peran</small>Co-author artikel ilmiah, tim 4 penulis</div>
+        <div class="g"><small class="lbl">Tools</small>Google Forms, Excel, SmartPLS</div>
+        <div class="g"><small class="lbl">Data</small>Survei 230 mahasiswa pengguna paylater</div>
+        <div class="g"><small class="lbl">Konteks</small>Metode Penelitian, Sem. 5 (draf artikel JBMP)</div>
+      </div>
+      <div class="cgrid">
+        <div class="ctext">
+          <div><h3 class="dt">Pendekatan</h3>
+            <ol class="steps">
+              <li>Kerangka Theory of Planned Behavior; kuesioner Likert untuk 7 konstruk.</li>
+              <li>Outer model (loading 0,77 sampai 0,88) dan inner model (koefisien jalur, R&sup2;).</li>
+              <li>Bootstrapping untuk signifikansi jalur dan uji moderasi.</li>
+            </ol>
+          </div>
+          <div><h3 class="dt">Temuan</h3>
+            <ul class="ticks">
+              <li>Kemudahan akses (&beta; 0,368), promo &amp; cicilan (&beta; 0,263), dan pengaruh teman (&beta; 0,246) membentuk sikap positif (R&sup2; 0,262).</li>
+              <li>Sikap meningkatkan intensitas penggunaan (&beta; 0,374), dan intensitas meningkatkan tekanan finansial (<b>&beta; 0,401</b>; R&sup2; 0,201).</li>
+              <li>Literasi keuangan <b>tidak</b> memoderasi jalur tersebut (&beta; &minus;0,029; p = 0,632).</li>
+            </ul>
+          </div>
+          <div class="reco"><h3 class="dt">Makna bisnis</h3><p>Edukasi literasi saja tidak cukup meredam dampak. Hasil ini memberi dasar bagi penyedia paylater, kampus, dan regulator untuk merancang fitur, edukasi, dan perlindungan konsumen muda.</p></div>
+          <div class="kpis k3">
+            <div class="kpi g"><b>230</b><span>responden mahasiswa Surabaya</span></div>
+            <div class="kpi g"><b>0,401</b><span>pengaruh intensitas ke tekanan finansial</span></div>
+            <div class="kpi g"><b>p 0,632</b><span>literasi tidak meredam dampak</span></div>
+          </div>
+        </div>
+        <div class="cvis">
+          <figure class="shot"><img src="assets/pls_model.png" alt="Model PLS-SEM hasil SmartPLS"><figcaption><i>Asli</i>Output SmartPLS: koefisien jalur, outer loading, dan R&sup2; tiap konstruk.</figcaption></figure>
+          <div class="legend g">
+            <div><b>KA</b> kemudahan akses<br><b>PR</b> promo &amp; cicilan<br><b>PT</b> pengaruh teman</div>
+            <div><b>SP</b> sikap terhadap paylater<br><b>IP</b> intensitas penggunaan<br><b>TF</b> tekanan finansial</div>
+            <div><b>LK</b> literasi keuangan (moderator)<br>Kontrol: lama pakai, uang saku, jumlah platform</div>
+          </div>
+        </div>
+      </div>
+      <a class="next g" href="#karya"><span class="lbl">Selesai</span><b>Kembali ke semua karya &rarr;</b></a>
+    </div>
+  </div>
+</article>
+
+<!-- ================= HOME (bagian 2) ================= -->
+<div class="home">
+  <div class="pp">
+    <section class="wrap sect" id="proyek-lain">
+      <p class="eyebrow">Proyek pendukung</p>
+      <h2 class="sec">Dashboard, database, analitik keputusan, dan finansial</h2>
+      <div class="mini">
+        <article class="mc g">
+          <div class="th cv"><img src="assets/pbi_training.jpg" alt="Dashboard Power BI biaya pelatihan"></div>
+          <div class="tx"><div class="tg">Power BI &middot; Tim</div><h4>Dashboard Biaya Pelatihan &amp; Engagement</h4><p>KPI biaya pelatihan US$1,59 juta, rata-rata satisfaction 3,03 dan engagement 2,94, dengan slicer divisi, gender, dan tipe pelatihan.</p></div>
+        </article>
+        <article class="mc g">
+          <div class="th"><img src="assets/ahp.jpg" alt="Hierarki AHP"></div>
+          <div class="tx"><div class="tg">AHP &middot; Bagian saya di capstone</div><h4>Prioritas Strategi Kinerja SDM</h4><p>Bobot Employee Performance 0,648 dengan CR 0,003. Prioritas utama: pelatihan teknis terarah (0,300), lalu pengendalian overtime (0,240).</p></div>
+        </article>
+        <article class="mc g">
+          <div class="th"><img src="assets/vensim.jpg" alt="Model system dynamics di Vensim"></div>
+          <div class="tx"><div class="tg">Vensim &middot; Tim</div><h4>System Dynamics Kinerja Karyawan</h4><p>Model stock-flow 12 bulan untuk menguji skenario training, pengendalian overtime, pengembangan karier, dan kombinasinya.</p></div>
+        </article>
+        <article class="mc g">
+          <div class="th"><img src="assets/erd.png" alt="ERD database Open Library"></div>
+          <div class="tx"><div class="tg">SQL / MySQL &middot; Tim</div><h4>Database Open Library</h4><p>ERD 6 entitas, diimplementasikan di phpMyAdmin dengan DDL, DML, JOIN, subquery, view, dan transaksi.</p></div>
+        </article>
+        <article class="mc g">
+          <div class="val">
+            <div><small>Target price MTEL</small><div class="big">Rp665</div></div>
+            <div class="row"><div><b>Rp496</b>harga saat analisis</div><div><b>+34,1%</b>potensi upside</div><div><b>13</b>sheet model</div></div>
+          </div>
+          <div class="tx"><div class="tg">Excel &middot; Analisis investasi</div><h4>Valuasi Saham PT Dayamitra Telekomunikasi</h4><p>Laporan keuangan FY2021 sampai 2025, rasio dan DuPont, DCF dengan WACC, valuasi relatif, dan analisis sensitivitas.</p></div>
+        </article>
+        <article class="mc g">
+          <div class="th"><img src="assets/spss.png" alt="Output SPSS uji heteroskedastisitas"></div>
+          <div class="tx"><div class="tg">SPSS &amp; survei &middot; Tim</div><h4>Riset Statistik Mahasiswa</h4><p>Regresi linear berganda pada 105 responden (uji asumsi klasik, uji t dan F) serta survei e-wallet 78 mahasiswa: GoPay dominan, 39,74%.</p></div>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <div class="pp">
+    <section class="wrap sect" id="penghargaan">
+      <p class="eyebrow">Honors &amp; awards</p>
+      <h2 class="sec">Menguji analisis di kompetisi nasional dan internasional</h2>
+      <div class="awards">
+        <article class="aw g g-yel">
+          <div class="fr"><img src="assets/aw_gic.jpg" alt="Letter of Acceptance semifinalis GIVA Innovation Challenge 2026"></div>
+          <div class="awb">
+            <span class="badge">Top 60 Semifinalist</span>
+            <h3>GIVA Innovation Challenge (GIC) 2026</h3>
+            <p class="by">GIVA Foundation &middot; Desember 2026 &middot; kompetisi internasional</p>
+            <p>Memimpin tim ZALAS di Track 3: Digital Transformation &amp; Social Equity. Kami merancang <b>PayShape</b>, alat literasi keuangan yang mensimulasikan cicilan pinjaman online dari setiap bulan mulai dalam riwayat pendapatan, sehingga pekerja berpenghasilan tidak tetap bisa melihat kapan dananya akan kurang.</p>
+            <div class="tags"><span>Ketua tim</span><span>Literasi keuangan</span><span>Desain eksperimen</span><span>Prototipe web</span></div>
+          </div>
+        </article>
+        <article class="aw g">
+          <div class="fr"><img src="assets/aw_kcap.jpg" alt="Sertifikat finalis Kalijaga Capital Festival 4th"></div>
+          <div class="awb">
+            <span class="badge y">Finalis</span>
+            <h3>Equity Research, Kalijaga Capital Festival 4th</h3>
+            <p class="by">KSPM FEBI UIN Sunan Kalijaga Yogyakarta &middot; 21 Mei 2026</p>
+            <p>Bersama tim ZALAS menyusun laporan riset ekuitas saham <b>SMDR (PT Samudera Indonesia Tbk)</b>: kinerja keuangan, makroekonomi, industri pelayaran, ESG, valuasi, dan analisis teknikal.</p>
+            <div class="kpis k3">
+              <div class="kpi g"><b>BUY</b><span>rekomendasi tim</span></div>
+              <div class="kpi g"><b>Rp450</b><span>target harga, skenario dasar</span></div>
+              <div class="kpi g"><b>30,8<small>%</small></b><span>potensi kenaikan</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <article class="aw-row g">
+        <div class="fr"><img src="assets/aw_esai.jpg" alt="Sampul esai JEJAK untuk Basolang National Essay Competition 2026"></div>
+        <div><small>Basolang National Essay Competition 2026 &middot; kategori mahasiswa</small><h4>JEJAK: data kebun sebagai tiket harga adil dan pasar bebas deforestasi bagi petani sawit swadaya</h4><p>Esai berbasis data primer dari kuesioner kepada 60 pekebun dan pengurus koperasi sawit, ditulis bersama Diaz Naufal Argani.</p></div>
+        <em>Peserta &middot; 2026</em>
+      </article>
+    </section>
+  </div>
+
+  <div class="pp">
+    <section class="wrap sect" id="sertifikat">
+      <p class="eyebrow">Sertifikasi</p>
+      <h2 class="sec">Belajar di luar kelas untuk memperkuat fondasi data</h2>
+      <article class="feat g g-yel">
+        <div class="fr"><img src="assets/cert_harisenin.jpg" alt="Sertifikat Data Analyst Bootcamp dari Harisenin"></div>
+        <div>
+          <p class="lbl">Bootcamp &middot; 3 bulan &middot; Batch 5</p>
+          <h3>Data Analyst Bootcamp</h3>
+          <p class="by">Harisenin.com &middot; lulus 19 September 2026</p>
+          <div class="kpis k3">
+            <div class="kpi g"><b>4,00</b><span>IPK akhir</span></div>
+            <div class="kpi g"><b>98</b><span>nilai akhir, grade A</span></div>
+            <div class="kpi g"><b>6<small>/6</small></b><span>modul teknis bernilai A</span></div>
+          </div>
+          <ul class="rows">
+            <li><span>Data Exploration with Excel</span><em>100</em></li>
+            <li><span>Data Exploration with SQL</span><em>95</em></li>
+            <li><span>Data Processing with Python</span><em>100</em></li>
+            <li><span>Building a Dashboard with Looker Studio</span><em>100</em></li>
+            <li><span>Creating Data-Driven Reports</span><em>95</em></li>
+          </ul>
+          <p class="soft">Soft skill: critical thinking &amp; problem solving 98, communication 98, self-regulated learning 96.</p>
+        </div>
+      </article>
+      <div class="hlist">
+        <article class="hc g"><div class="fr"><img src="assets/cert_gl.jpg" alt="Sertifikat Business Intelligence for Beginners"></div><div><small>Great Learning</small><h4>Business Intelligence for Beginners</h4><p>15 April 2026</p></div></article>
+        <article class="hc g"><div class="fr"><img src="assets/cert_simplilearn.jpg" alt="Sertifikat Fundamentals of Database"></div><div><small>Simplilearn SkillUp</small><h4>Fundamentals of Database: What is SQL?</h4><p>29 Oktober 2025</p></div></article>
+        <article class="hc g"><div class="fr"><img class="zoom" src="assets/cert_alison.jpg" alt="Kelulusan SQL for Beginners di Alison"></div><div><small>Alison</small><h4>SQL for Beginners</h4><p>Lulus dengan nilai 80% &middot; 2025</p></div></article>
+      </div>
+    </section>
+  </div>
+
+  <div class="pp">
+    <section class="wrap sect" id="organisasi">
+      <p class="eyebrow">Organisasi &amp; kegiatan</p>
+      <h2 class="sec">Aktif di himpunan dan kepanitiaan kampus</h2>
+      <div class="hlist">
+        <article class="hc g"><div class="fr"><img src="assets/org_psdm.jpg" alt="Sertifikat Junior Staff Human Resources HMBD"></div><div><small>HMBD &middot; 2024/2025</small><h4>Junior Staff Human Resources</h4><p>Himpunan Mahasiswa Bisnis Digital Telkom University Surabaya</p></div></article>
+        <article class="hc g"><div class="fr"><img src="assets/org_digitopia.jpg" alt="Sertifikat Koordinator Divisi Acara Digitopia Fair 3.0"></div><div><small>HMBD &middot; 2025</small><h4>Koordinator Divisi Acara</h4><p>Digitopia Fair 3.0, acara teknologi, kreativitas, dan kolaborasi digital</p></div></article>
+        <article class="hc g"><div class="fr"><img src="assets/org_dekorasi.jpg" alt="Sertifikat Koordinator Dekorasi Digivolution 5.0"></div><div><small>HMBD &middot; 2025</small><h4>Koordinator Dekorasi</h4><p>Kepanitiaan Digivolution 5.0</p></div></article>
+        <article class="hc g"><div class="fr"><img src="assets/org_opening.jpg" alt="Sertifikat Anggota Acara Opening Lecture Bisnis Digital 2025"></div><div><small>HMBD &middot; 2025</small><h4>Anggota Acara</h4><p>Opening Lecture Bisnis Digital 2025</p></div></article>
+        <article class="hc g"><div class="fr"><img src="assets/org_olahrasa.jpg" alt="Sertifikat Anggota Divisi Acara Olahrasa"></div><div><small>HMBD &middot; 19 sampai 20 Mei 2025</small><h4>Anggota Divisi Acara</h4><p>Olahrasa, Himpunan Mahasiswa Bisnis Digital</p></div></article>
+        <article class="hc g"><div class="fr"><img src="assets/org_peduly.jpg" alt="Sertifikat volunteer Peduly"></div><div><small>Peduly &middot; 18 Januari 2026</small><h4>Volunteer</h4><p>Berkarya Tanpa Suara: membuat wayang dan belajar bahasa isyarat</p></div></article>
+      </div>
+    </section>
+    <section class="wrap" id="kontak">
+      <div class="contact g">
+        <p class="eyebrow">Kontak</p>
+        <h2>Mari bekerja sama</h2>
+        <p class="sub">Terbuka untuk magang dan proyek di bidang Data Analyst, Business Intelligence, dan Business Analyst.</p>
+        <div class="clist">
+          <div class="crow">
+            <span class="ico" style="background:var(--red)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></span>
+            <div><small>Email</small><span><a href="mailto:a.zalfa.m@gmail.com">a.zalfa.m@gmail.com</a></span></div>
+            <button class="pill noprint" type="button" data-copy="a.zalfa.m@gmail.com">Salin</button>
+          </div>
+          <div class="crow">
+            <span class="ico" style="background:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span>
+            <div><small>Lokasi</small><span>Surabaya, Jawa Timur</span></div>
+            <span></span>
+          </div>
+          <div class="crow">
+            <span class="ico" style="background:#d39b00"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+            <div><small>Dashboard Looker Studio</small><span>HR Analytics PT DigiPeople</span></div>
+            <a class="pill" href="https://lookerstudio.google.com/reporting/f84cdece-1ef2-4969-b85b-c4c6d6860099" target="_blank" rel="noopener">Buka &#8599;</a>
+          </div>
+          <div class="crow noprint">
+            <span class="ico" style="background:#3446b0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 11v6M9.5 14.5 12 17l2.5-2.5"/></svg></span>
+            <div><small>Versi PDF</small><span>Portofolio Data Analyst</span></div>
+            <a class="pill" href="Portofolio%20Data%20Analyst%20-%20Atika%20Zalfa%20Maulidia.pdf" download>Unduh</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+</main>
+
+<footer class="site">
+  <p>&copy; 2026 <b>Atika Zalfa Maulidia</b></p>
+  <p>Data Analyst &amp; Business Intelligence &middot; Surabaya, Jawa Timur</p>
+</footer>
+
+<nav class="dock" aria-label="Navigasi bawah">
+  <a href="#atas" data-s="atas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V20h-5v-6H9v6H4z"/></svg>Beranda</a>
+  <a href="#profil" data-s="profil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Profil</a>
+  <a href="#karya" data-s="karya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Karya</a>
+  <a href="#kontak" data-s="kontak"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>Kontak</a>
+</nav>
+
+<script>
+{
+  const root=document.documentElement;
+  const btn=document.getElementById('themeBtn');
+  btn.addEventListener('click',()=>{
+    const t=root.dataset.theme==='dark'?'light':'dark';
+    root.dataset.theme=t;
+    try{localStorage.setItem('theme',t)}catch(e){}
+  });
+
+  const cases=[...document.querySelectorAll('.case')];
+  const dockLinks=[...document.querySelectorAll('.dock a')];
+  const mark=id=>dockLinks.forEach(a=>a.classList.toggle('on',a.dataset.s===id));
+  function route(){
+    const h=location.hash;
+    const c=cases.find(x=>'#'+x.id===h);
+    document.body.classList.toggle('in-case',!!c);
+    cases.forEach(x=>x.classList.toggle('on',x===c));
+    if(c){window.scrollTo({top:0});mark('karya');return}
+    if(h.length>1){const t=document.getElementById(h.slice(1));if(t)requestAnimationFrame(()=>t.scrollIntoView())}
+  }
+  addEventListener('hashchange',route);
+  route();
+
+  const spy=new IntersectionObserver(es=>{
+    if(document.body.classList.contains('in-case'))return;
+    es.forEach(e=>{if(e.isIntersecting)mark(e.target.id)});
+  },{rootMargin:'-45% 0px -50% 0px'});
+  ['atas','profil','karya','kontak'].forEach(id=>{const el=document.getElementById(id);if(el)spy.observe(el)});
+
+  document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Tersalin'}catch(e){b.textContent='Gagal menyalin'}
+    setTimeout(()=>{b.textContent='Salin'},1600);
+  }));
+}
+</script>
+</body>
+</html>
